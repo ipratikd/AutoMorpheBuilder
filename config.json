@@ -1,0 +1,18 @@
+{
+  "patch_repos": {
+    "com.google.android.youtube": {
+      "name": "truecaller",
+      "repo": "heval99/Heval-Morphe-Patches",
+      "branch": "main",
+      "apkmirror_path": "true-software-scandinavia-ab/truecaller-caller-id-block",
+      "display_name": "Truecaller"
+    }
+  },
+  "cli": {
+    "repo": "MorpheApp/morphe-desktop",
+    "branch": "main"
+  },
+  "preferred_arch": "arm64-v8a",
+  "auto_update_urls": true,
+  "download_urls": {}
+}
