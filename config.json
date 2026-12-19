@@ -8,7 +8,7 @@
       "display_name": "Truecaller"
     },
     "com.cloudflare.onedotonedotonedotone": {
-      "name": "1.1.1.1",
+      "name": "warp",
       "repo": "rushiforai/morphe-patches",
       "branch": "main",
       "apkmirror_path": "cloudflare/1-1-1-1-faster-safer-internet",
