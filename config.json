@@ -6,6 +6,13 @@
       "branch": "main",
       "apkmirror_path": "true-software-scandinavia-ab/truecaller-caller-id-block",
       "display_name": "Truecaller"
+    },
+    "com.reddit.frontpage": {
+      "name": "reddit",
+      "repo": "Nai64/Nai64ExtraPatches",
+      "branch": "main",
+      "apkmirror_path": "redditinc/reddit",
+      "display_name": "Reddit"
     }
   },
   "cli": {
