@@ -7,12 +7,12 @@
       "apkmirror_path": "true-software-scandinavia-ab/truecaller-caller-id-block",
       "display_name": "Truecaller"
     },
-    "com.reddit.frontpage": {
-      "name": "reddit",
-      "repo": "Nai64/Nai64ExtraPatches",
+    "com.cloudflare.onedotonedotonedotone": {
+      "name": "1.1.1.1",
+      "repo": "rushiforai/morphe-patches",
       "branch": "main",
-      "apkmirror_path": "redditinc/reddit",
-      "display_name": "Reddit"
+      "apkmirror_path": "cloudflare/1-1-1-1-faster-safer-internet",
+      "display_name": "1.1.1.1 + WARP: Safer Internet"
     }
   },
   "cli": {
