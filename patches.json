@@ -61,6 +61,16 @@
       "Spoof Widevine / DRM level": false,
       "Spoof app signature": false,
       "Spoof install source": false
+    },
+    "app.ninjavpn.android": {
+      "Disable PairIP license check": false,
+      "Fix Firebase after re-signing": false,
+      "GmsCore support (MicroG)": false,
+      "Provide Original app certificate": false,
+      "Spoof Widevine / DRM level": false,
+      "Spoof app signature": false,
+      "Spoof install source": false,
+      "Unlock Premium": true
     }
   }
 }
