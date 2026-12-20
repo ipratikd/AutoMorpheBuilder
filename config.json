@@ -13,13 +13,6 @@
       "branch": "main",
       "apkmirror_path": "cloudflare/1-1-1-1-faster-safer-internet",
       "display_name": "1.1.1.1 + WARP: Safer Internet"
-    },
-    "app.ninjavpn.android": {
-      "name": "Ninja VPN",
-      "repo": "rushiforai/morphe-patches",
-      "branch": "main",
-      "apkmirror_path": "https://apkcube.com/ninja-vpn-fast-secure-vpn/app.ninjavpn.android",
-      "display_name": "Ninja VPN"
     }
   },
   "cli": {
